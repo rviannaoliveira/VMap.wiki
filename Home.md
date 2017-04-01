@@ -63,7 +63,7 @@ Inside of library there are some utils that you can use
 ```java
 List<Address> addresses = MapsUtil.getAddresses(context, latLng);
 ```
-or you can take the address with formatting
+or you can take the address with **formatting**
 ```java
 String addressComplete = MapsUtil.formatAddressAutoComplete(addresses.get(0).getThoroughfare(), addresses.get(0).getSubThoroughfare());
 ```

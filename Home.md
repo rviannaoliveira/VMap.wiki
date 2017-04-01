@@ -32,6 +32,14 @@ private final int RESULT_MAP = 1234;
 and add it as you call a Activity or Fragment
 ```java
 Intent intent = new Intent(context, MapsActivity.class);
+```
+or you can pass latitude and longitude to open with marker already
+
+```java
+  map.putExtra(MapsActivity.LATITUDE, latLng.latitude);
+  map.putExtra(MapsActivity.LONGITUDE, latLng.longitude);
+```
+```java
 this.startActivityForResult(map, RESULT_MAP); //Activity 
 getActivity().startActivityForResult(map, RESULT_MAP); //Fragment
 ```
@@ -45,6 +53,17 @@ then you will receive the LatLng
             LatLng latLng = MapsUtil.getLatLgn(data.getExtras());
         }
     }
+```
+## **Tools**
+Inside of library there are some utils that you can use
+
+**get List<Address>**
+```java
+List<Address> addresses = MapsUtil.getAddresses(context, latLng);
+```
+or you can take the address with formatting
+```java
+String addressComplete = MapsUtil.formatAddressAutoComplete(addresses.get(0).getThoroughfare(), addresses.get(0).getSubThoroughfare());
 ```
 
 ## **License**

@@ -59,7 +59,7 @@ public void onActivityResult(int requestCode, int resultCode, Intent data) {
 ## **Tools**
 Inside of library there are some utils that you can use
 
-**get List<Address>**
+**get List of Address**
 ```java
 List<Address> addresses = MapsUtil.getAddresses(context, latLng);
 ```

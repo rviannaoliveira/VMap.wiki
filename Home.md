@@ -68,6 +68,10 @@ or you can take the address with **formatting**
 String addressComplete = MapsUtil.formatAddressAutoComplete(addresses.get(0).getThoroughfare(), addresses.get(0).getSubThoroughfare());
 ```
 
+## **Applications that use this library**
+
+https://play.google.com/store/apps/details?id=com.rviannaoliveira.jachegou
+
 ## **License**
 
 ```

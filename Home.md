@@ -1,9 +1,9 @@
-# **VMAP**
+ # **VMAP**
 Library to facilitate and expedite the implementation of maps in your project
 ## **Requirements**
 The libray requires Android **API level 15+.**
 
-## **Demo**
+## **ScreenShot**
 <img src="https://github.com/rviannaoliveira/VMap/blob/master/images/first.png" width="360" height="600">
 <img src="https://github.com/rviannaoliveira/VMap/blob/master/images/second.png" width="360" height="600">
 
@@ -39,7 +39,7 @@ or you can pass latitude and longitude to open with marker already
 map.putExtra(MapsActivity.LATITUDE, latLng.latitude);
 map.putExtra(MapsActivity.LONGITUDE, latLng.longitude);
 ```
-then you need to call Activity with result
+then you need to call Activity or Fragment with result
 
 ```java
 this.startActivityForResult(map, RESULT_MAP); //Activity 

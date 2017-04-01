@@ -48,13 +48,13 @@ getActivity().startActivityForResult(map, RESULT_MAP); //Fragment
 
 then you will receive the LatLng 
 ```java
-    @Override
-    public void onActivityResult(int requestCode, int resultCode, Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        if (RESULT_MAP == requestCode && resultCode == Activity.RESULT_OK) {
-            LatLng latLng = MapsUtil.getLatLgn(data.getExtras());
-        }
+@Override
+public void onActivityResult(int requestCode, int resultCode, Intent data) {
+  super.onActivityResult(requestCode, resultCode, data);
+    if (RESULT_MAP == requestCode && resultCode == Activity.RESULT_OK) {
+       LatLng latLng = MapsUtil.getLatLgn(data.getExtras());
     }
+}
 ```
 ## **Tools**
 Inside of library there are some utils that you can use

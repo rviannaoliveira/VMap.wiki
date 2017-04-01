@@ -36,9 +36,11 @@ Intent intent = new Intent(context, MapsActivity.class);
 or you can pass latitude and longitude to open with marker already
 
 ```java
-  map.putExtra(MapsActivity.LATITUDE, latLng.latitude);
-  map.putExtra(MapsActivity.LONGITUDE, latLng.longitude);
+map.putExtra(MapsActivity.LATITUDE, latLng.latitude);
+map.putExtra(MapsActivity.LONGITUDE, latLng.longitude);
 ```
+then you need to call Activity with result
+
 ```java
 this.startActivityForResult(map, RESULT_MAP); //Activity 
 getActivity().startActivityForResult(map, RESULT_MAP); //Fragment

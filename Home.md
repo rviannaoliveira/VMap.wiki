@@ -1,6 +1,11 @@
  # **VMAP**
-Library to facilitate and expedite the implementation of maps in your project
-## **Requirements**
+
+[![Twitter: @rviannna](https://img.shields.io/twitter/url/https/github.com/rviannaoliveira/VMap.svg?style=social)](https://twitter.com/rviannna)
+[![GitHub forks](https://img.shields.io/github/forks/rviannaoliveira/VMap.svg)](https://github.com/rviannaoliveira/VMap/network)
+[![GitHub stars](https://img.shields.io/github/stars/rviannaoliveira/VMap.svg)](https://github.com/rviannaoliveira/VMap/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/rviannaoliveira/VMap.svg)](https://github.com/rviannaoliveira/VMap/issues)
+
+Easy library to speed up the use of maps## **Requirements**
 The libray requires Android **API level 15+.**
 
 ## **ScreenShot**
@@ -34,15 +39,15 @@ Declare a variable in Activity or Fragment to get later
 ```java
 private final int RESULT_MAP = 1234;
 ```
-and add it as you call a Activity or Fragment
+and add the following when you call a Activity or Fragment
 ```java
-Intent intent = new Intent(context, MapsActivity.class);
+Intent map = new Intent(context, VMapsActivity.class);
 ```
-or you can pass latitude and longitude to open with marker already
+or you can set latitude and longitude to open already with marker
 
 ```java
-map.putExtra(MapsActivity.LATITUDE, latLng.latitude);
-map.putExtra(MapsActivity.LONGITUDE, latLng.longitude);
+map.putExtra(VMapsActivity.LATITUDE, latLng.latitude);
+map.putExtra(VMapsActivity.LONGITUDE, latLng.longitude);
 ```
 then you need to call Activity or Fragment with result
 
@@ -57,20 +62,20 @@ then you will receive the LatLng
 public void onActivityResult(int requestCode, int resultCode, Intent data) {
   super.onActivityResult(requestCode, resultCode, data);
     if (RESULT_MAP == requestCode && resultCode == Activity.RESULT_OK) {
-       LatLng latLng = MapsUtil.getLatLgn(data.getExtras());
+       LatLng latLng = VMapsUtil.getLatLgn(data.getExtras());
     }
 }
 ```
 ## **Tools**
-Inside of library there are some utils that you can use
+Inside of library there are some utils methods that you can use
 
 **get List of Address**
 ```java
-List<Address> addresses = MapsUtil.getAddresses(context, latLng);
+List<Address> addresses = VMapsUtil.getAddresses(context, latLng);
 ```
 or you can take the address with **formatting**
 ```java
-String addressComplete = MapsUtil.formatAddressAutoComplete(addresses.get(0).getThoroughfare(), addresses.get(0).getSubThoroughfare());
+String addressComplete = VMapsUtil.formatAddressAutoComplete(addresses.get(0).getThoroughfare(), addresses.get(0).getSubThoroughfare());
 ```
 
 ## **Applications that use this library**
